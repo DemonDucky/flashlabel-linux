@@ -6,6 +6,7 @@
 *PCFileName: "YXWL318.PPD"
 *Manufacturer: "YXWL"
 *ModelName: "YXWL 318Pro"
+*Product: "(YXWL 318Pro)"
 *ShortNickName: "YXWL 318Pro"
 *NickName: "YXWL 318Pro Label (TSPL)"
 *PSVersion: "(3010.000) 0"
@@ -41,5 +42,47 @@
 
 *DefaultResolution: 203dpi
 *Resolution 203dpi/203 DPI: "<< /HWResolution [203 203] >> setpagedevice"
+
+*OpenUI *Darkness/Darkness: PickOne
+*OrderDependency: 20 AnySetup *Darkness
+*DefaultDarkness: 12
+*Darkness 0/0: ""
+*Darkness 1/1: ""
+*Darkness 2/2: ""
+*Darkness 3/3: ""
+*Darkness 4/4: ""
+*Darkness 5/5: ""
+*Darkness 6/6: ""
+*Darkness 7/7: ""
+*Darkness 8/8: ""
+*Darkness 9/9: ""
+*Darkness 10/10: ""
+*Darkness 11/11: ""
+*Darkness 12/12 (recommended): ""
+*Darkness 13/13: ""
+*Darkness 14/14: ""
+*Darkness 15/15: ""
+*CloseUI: *Darkness
+
+*OpenUI *PrintSpeed/Print Speed: PickOne
+*OrderDependency: 20 AnySetup *PrintSpeed
+*DefaultPrintSpeed: 3
+*PrintSpeed 1/1 ips: ""
+*PrintSpeed 2/2 ips: ""
+*PrintSpeed 3/3 ips (recommended): ""
+*PrintSpeed 4/4 ips: ""
+*PrintSpeed 5/5 ips: ""
+*PrintSpeed 6/6 ips: ""
+*CloseUI: *PrintSpeed
+
+*OpenUI *Threshold/Black Threshold: PickOne
+*OrderDependency: 20 AnySetup *Threshold
+*DefaultThreshold: 175
+*Threshold 128/128 (thinnest): ""
+*Threshold 150/150: ""
+*Threshold 175/175 (recommended): ""
+*Threshold 200/200: ""
+*Threshold 220/220 (boldest): ""
+*CloseUI: *Threshold
 
 *% End of PPD
